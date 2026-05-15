@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="converter-card">
+      <h1>Temperature Converter</h1>
+      <p>Enter a temperature value, choose the units, and convert instantly.</p>
+      <form id="converter-form" class="converter-form" autocomplete="off">
+        <label for="value-input">Temperature value</label>
+        <input id="value-input" name="value" type="number" step="any" placeholder="e.g. 32" />
+
+        <div class="select-group">
+          <div>
+            <label for="from-unit">Convert from</label>
+            <select id="from-unit" name="fromUnit">
+              <option value="">Select unit</option>
+              <option value="celsius">Celsius (°C)</option>
+              <option value="fahrenheit">Fahrenheit (°F)</option>
+              <option value="kelvin">Kelvin (K)</option>
+              <option value="rankine">Rankine (°R)</option>
+            </select>
+          </div>
+          <div>
+            <label for="to-unit">Convert to</label>
+            <select id="to-unit" name="toUnit">
+              <option value="">Select unit</option>
+              <option value="celsius">Celsius (°C)</option>
+              <option value="fahrenheit">Fahrenheit (°F)</option>
+              <option value="kelvin">Kelvin (K)</option>
+              <option value="rankine">Rankine (°R)</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="convert-button" type="submit" disabled>Convert</button>
+      </form>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
